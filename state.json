@@ -1,12 +1,16 @@
 {
-"checked": "2026-12-11",
-"forecastHour": "2026-12-11T19",
+"checked": "2026-12-12",
+"forecastHour": "2026-12-12T10",
 "sent": {
 "aggelohori|2026-12-12|24h": 1,
+"aggelohori|2026-12-12|live": 1,
 "agiosmamas|2026-12-12|24h": 1,
+"agiosmamas|2026-12-13|24h": 1,
 "alykes|2026-12-12|24h": 1,
 "epanomi|2026-12-12|24h": 1,
+"epanomi|2026-12-13|24h": 1,
 "kleidi|2026-12-12|24h": 1,
-"stomio|2026-12-12|24h": 1
+"stomio|2026-12-12|24h": 1,
+"stomio|2026-12-13|24h": 1
 }
 }
