@@ -1,7 +1,8 @@
 {
 "checked": "2026-12-24",
-"forecastHour": "2026-12-24T02",
+"forecastHour": "2026-12-24T08",
 "sent": {
+"epanomi|2026-12-25|24h": 1,
 "stomio|2026-12-24|24h": 1
 }
 }
