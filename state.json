@@ -1,5 +1,8 @@
 {
 "checked": "2027-01-02",
-"forecastHour": "2027-01-02T07",
-"sent": {}
+"forecastHour": "2027-01-02T14",
+"sent": {
+"agiosmamas|2027-01-03|24h": 1,
+"epanomi|2027-01-03|24h": 1
+}
 }
